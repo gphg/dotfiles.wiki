@@ -24,9 +24,11 @@ Some software aren't available on Scoop or need to be run on Administrator or sc
 - `nodejs` - `npm`; a very your last option.
 - `php` - At least it isn't `perl`. Be sure `composer` in installed too.
 
-### Fun
+## Fun
 - `youtube-dl`
 - `gallery-dl`
 - `scrcpy`
 - `dosbox`
 - `antimicro`
+- `deluge`
+- `aria2`
